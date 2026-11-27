@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.apkcatalog'
+    compileSdk 35
+    defaultConfig { applicationId 'ru.apkcatalog'; minSdk 26; targetSdk 35; versionCode 3; versionName '1.2' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false } }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20160810'
+}
