@@ -7,6 +7,14 @@
 
 **[Скачать APK 1.2](https://github.com/jeronimo701/APK-Catalog/releases/download/v1.2/APK-Catalog-1.2.apk)** · **[История изменений](CHANGELOG.md)** · **[Все проекты](https://jeronimo701.github.io/)**
 
+
+## Скриншоты
+
+APK Каталог 1.2 на чистом эмуляторе Android 15. Каталог загружен с настроенного сервера; скачивание и установка сторонних APK на этом снимке не выполнялись.
+
+<p><img src="docs/screenshots/catalog-1.2.png" alt="Каталог приложений и выбор папки" width="320"> </p>
+
+
 ## Что умеет
 
 | Найти | Выбрать | Скачать |
